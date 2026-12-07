@@ -1,0 +1,62 @@
+# Adobe 离线包与二进制 —— 本仓库明确不分发任何 Adobe 商业软件内容
+products/
+offline/
+PS20*/
+Pr20*/
+*.zip
+*.7z
+*.dmg
+*.iso
+*.img
+
+# 破解件 / 激活工具 —— 明确排除
+Crack/
+*crack*
+*keygen*
+*activat*
+*.nfo
+
+# 安装日志与产物
+*.log
+logs/
+
+# prefix 产物（体积巨大）
+prefixes/
+*.reg
+*.reg.bak-*
+system.reg
+user.reg
+dosdevices/
+
+# Adobe 配置与缓存
+*.aep
+*.aepx
+*.prproj
+*.psd
+*.psb
+*.prfpset
+*.dwt
+*.bak
+*.bak-*
+adobe/
+CameraRaw/
+CameraProfiles/
+LensProfiles/
+Neutron/
+
+# 字体文件（体积大）
+*.ttc
+*.ttf
+*.otf
+*.fon
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# 临时文件
+*.tmp
